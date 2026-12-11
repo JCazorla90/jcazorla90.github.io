@@ -1,111 +1,547 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>🚀 Base Estelar de Jose Cazorla 👾</title>
-  <link rel="stylesheet" href="styles.css">
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-  <script src="https://d3js.org/d3.v7.min.js"></script>
-  <script src="https://unpkg.com/d3-delaunay@6"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jose Cazorla Gijón · Arquitecto senior de seguridad</title>
+<meta name="claude:search" content="Portfolio ejecutivo de un arquitecto senior de seguridad con estética de expediente. Papel claro, tipografía de dossier y texto censurado que se revela al hacer scroll. Incluye enfoque de liderazgo, seguridad de la IA, criptografía poscuántica, trayectoria, recomendaciones, proyectos y artículos.">
+<meta name="description" content="Jose Cazorla Gijón, arquitecto senior de seguridad en Kyndryl. Ayuda a convertir el riesgo de ciberseguridad en decisiones de negocio: gobierno, cloud, seguridad de la IA y preparación poscuántica.">
+<meta name="author" content="Jose Cazorla Gijón">
+<meta name="theme-color" content="#f2f1ed">
+<link rel="canonical" href="https://jcazorla90.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Jose Cazorla Gijón · Arquitecto senior de seguridad">
+<meta property="og:description" content="Ayudo a convertir el riesgo de ciberseguridad en decisiones de negocio. Gobierno, cloud, seguridad de la IA y criptografía poscuántica.">
+<meta property="og:url" content="https://jcazorla90.github.io/">
+<meta property="og:image" content="https://jcazorla90.github.io/foto.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@JCazorla90">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f2f1ed'/%3E%3Crect x='5' y='12' width='22' height='8' fill='%23141414'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Jose Cazorla Gijón","url":"https://jcazorla90.github.io/","image":"https://jcazorla90.github.io/foto.jpg","jobTitle":"Arquitecto senior de seguridad","worksFor":{"@type":"Organization","name":"Kyndryl"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Universidad Isabel I"},"address":{"@type":"PostalAddress","addressLocality":"Valencia","addressCountry":"ES"},"knowsAbout":["Estrategia de ciberseguridad","Gobierno de la seguridad","Gestión de riesgos","Seguridad de la IA","Criptografía poscuántica","Seguridad cloud","DevSecOps","ISO 27001","ENS","NIS2","DORA","Ley europea de IA","Informática forense"],"sameAs":["https://www.linkedin.com/in/jose-cazorla/","https://github.com/JCazorla90","https://x.com/JCazorla90","https://lamazmorradeliandroide.blogspot.com/"]}
+</script>
+<style>
+/*
+  VOICE: líder de seguridad que habla claro a dirección; el humor friki vive en los márgenes del expediente.
+  IDEA: un expediente clasificado que se desclasifica mientras lo lees (enmascarar y revelar datos es su oficio).
+  PICTURE: portada de dossier con nombre gigante, foto de carné, campos tecleados y sello rojo; censuras que se retiran.
+  NOTE: tono humilde y en primera persona; nada de autopuntuaciones ni sellos.
+  COLOUR/TYPE: papel frío, tinta negra, rojo de sello y marcador amarillo; Archivo (ancho variable) + IBM Plex Mono para lo tecleado.
+  LAYOUT: folios a ancho completo separados por reglas dobles, columnas de margen con anotaciones, sin tarjetas.
+*/
+:root{
+  --paper:#f2f1ed;--paper-2:#e9e7e1;--ink:#141414;--ink-2:#45443f;--ink-3:#6b6a63;--rule:#c9c6bd;
+  --red:#cf2a1f;--marker:#ffe14d;
+  --sans:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --wrap:1240px;--gutter:clamp(18px,4.5vw,56px);--ease:cubic-bezier(.2,.7,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--sans);font-stretch:100%;-webkit-font-smoothing:antialiased;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.5;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit}
+img{display:block;max-width:100%}
+::selection{background:var(--marker);color:var(--ink)}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gutter)}
+.skip{position:absolute;left:-9999px}.skip:focus{left:8px;top:8px;z-index:60;background:var(--ink);color:var(--paper);padding:8px 14px}
+h1,h2,h3{margin:0;font-family:var(--sans)}
+.mono{font-family:var(--mono)}
+
+/* Top bar */
+.bar{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:2px solid var(--ink)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:56px}
+.file{font:500 13px var(--mono);display:flex;gap:14px;align-items:center;white-space:nowrap}
+.file b{background:var(--ink);color:var(--paper);padding:3px 8px;font-weight:600}
+.nav{display:flex;gap:0}
+.nav a{font:600 14px var(--sans);text-decoration:none;padding:8px 12px;border-left:1px solid var(--rule)}
+.nav a:hover{background:var(--ink);color:var(--paper)}
+.nav a.cta{background:var(--red);color:#fff;border-color:var(--red)}
+.progress{position:absolute;left:0;bottom:-2px;height:2px;width:100%;background:var(--red);transform-origin:left;transform:scaleX(var(--p,0))}
+
+/* Redaction */
+.rd{position:relative;white-space:nowrap}
+.rd::after{content:"";position:absolute;left:-.08em;right:-.08em;top:.12em;bottom:.04em;background:var(--ink);transform-origin:right;transition:transform .7s var(--ease) var(--d,0s)}
+.rd.open::after{transform:scaleX(0)}
+.hl{background:linear-gradient(transparent 58%,var(--marker) 58%,var(--marker) 92%,transparent 92%);background-size:0 100%;background-repeat:no-repeat;transition:background-size .9s var(--ease) .2s}
+.in .hl,.hl.in{background-size:100% 100%}
+
+/* Stamp */
+.stamp{display:inline-block;font:700 15px/1.1 var(--mono);text-transform:uppercase;color:var(--red);border:3px solid var(--red);padding:8px 12px;transform:rotate(-7deg);mix-blend-mode:multiply;opacity:.9;letter-spacing:.04em}
+.js .stamp{opacity:0;transform:rotate(-7deg) scale(1.8)}
+.stamp.down{animation:thump .45s var(--ease) forwards}
+@keyframes thump{60%{opacity:.95;transform:rotate(-9deg) scale(.94)}100%{opacity:.9;transform:rotate(-7deg) scale(1)}}
+
+/* Cover */
+.cover{padding:clamp(28px,5vw,56px) 0 clamp(40px,6vw,72px);border-bottom:6px double var(--ink)}
+.cover-top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font:500 13px var(--mono);color:var(--ink-2);padding-bottom:14px;border-bottom:1px solid var(--ink)}
+.name{font-weight:900;font-stretch:62%;text-transform:uppercase;line-height:.84;letter-spacing:-.01em;font-size:clamp(3.2rem,11vw,9.6rem);margin:clamp(18px,3vw,30px) 0 0}
+.name span{display:block}
+.name .last{color:transparent;-webkit-text-stroke:2px var(--ink)}
+.cover-grid{display:grid;grid-template-columns:170px 1fr 300px;gap:clamp(20px,3vw,40px);margin-top:clamp(24px,4vw,40px);align-items:start}
+.photo{position:relative;width:170px;aspect-ratio:3/4;background:var(--paper-2);border:1px solid var(--ink);display:grid;place-items:center;font:500 12px var(--mono);color:var(--ink-3);overflow:hidden}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply}
+.photo-cap{font:400 12px var(--mono);color:var(--ink-3);margin-top:6px}
+.claim{font-weight:700;font-stretch:80%;font-size:clamp(1.9rem,3.6vw,3.1rem);line-height:1.04;text-wrap:balance;margin:0}
+.lede{margin:18px 0 0;font-size:clamp(1.05rem,1.4vw,1.2rem);color:var(--ink-2);max-width:56ch;text-wrap:pretty}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;font:700 16px var(--sans);text-decoration:none;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;transition:transform .12s var(--ease),background-color .15s var(--ease),color .15s var(--ease),box-shadow .15s var(--ease)}
+.btn:hover{box-shadow:4px 4px 0 var(--ink);transform:translate(-2px,-2px)}
+.btn:active{transform:scale(.96);box-shadow:none}
+.btn-red{background:var(--red);border-color:var(--red);color:#fff}
+.btn-red:hover{box-shadow:4px 4px 0 var(--ink)}
+.fields{margin:0;border-top:2px solid var(--ink)}
+.fields div{display:grid;grid-template-columns:110px 1fr;gap:10px;padding:9px 0;border-bottom:1px solid var(--rule)}
+.fields dt{font:500 12px var(--mono);color:var(--ink-3);text-transform:uppercase;padding-top:2px}
+.fields dd{margin:0;font:500 15px var(--mono)}
+.fields .goal dd{color:var(--red);font-weight:600}
+.cover .stamp{margin-top:22px}
+
+/* Folio */
+.folio{padding:clamp(56px,8vw,104px) 0;border-bottom:6px double var(--ink)}
+.folio-head{display:grid;grid-template-columns:220px 1fr;gap:clamp(20px,3vw,40px);margin-bottom:clamp(32px,5vw,56px);align-items:end}
+.folio-no{font:500 13px var(--mono);color:var(--ink-3);border-top:2px solid var(--ink);padding-top:8px}
+.folio-no b{display:block;color:var(--red);font-weight:600}
+.folio h2{font-weight:800;font-stretch:72%;text-transform:uppercase;font-size:clamp(2.4rem,6vw,4.6rem);line-height:.92;text-wrap:balance}
+.split{display:grid;grid-template-columns:220px 1fr;gap:clamp(20px,3vw,40px)}
+.note{font:400 13px/1.55 var(--mono);color:var(--ink-3)}
+.note b{color:var(--red);font-weight:600}
+
+/* Profile + statblock */
+.profile{display:grid;grid-template-columns:minmax(0,62ch);gap:clamp(24px,4vw,56px);align-items:start}
+.big{font-weight:600;font-stretch:88%;font-size:clamp(1.4rem,2.5vw,2.05rem);line-height:1.22;margin:0;text-wrap:pretty}
+.profile p.body{color:var(--ink-2);margin:22px 0 0;max-width:60ch}
+.statblock{background:#f7f6f2;border-top:5px solid var(--red);border-bottom:5px solid var(--red);padding:20px 22px;box-shadow:0 1px 0 var(--rule)}
+.statblock h3{font-weight:800;font-stretch:80%;font-size:26px;color:var(--red);text-transform:uppercase;line-height:1}
+.statblock .sub{font-style:italic;font-size:15px;color:var(--ink-2);margin:4px 0 12px}
+.sb-rule{height:3px;background:linear-gradient(90deg,var(--red),transparent);margin:12px 0}
+.sb-line{font-size:15px;margin:3px 0}.sb-line b{color:var(--red)}
+.abil{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));text-align:center;gap:4px}
+.abil div{padding:4px 0}
+.abil dt{font:600 12px var(--mono);color:var(--red)}
+.abil dd{margin:2px 0 0;font:500 14px var(--mono)}
+.abil .score{display:block;font:800 22px var(--sans);font-stretch:80%;color:var(--ink)}
+.statblock .fine{font:400 12px var(--mono);color:var(--ink-3);margin:10px 0 0}
+
+/* Doctrine */
+.clauses{list-style:none;margin:0;padding:0;counter-reset:c;display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(24px,4vw,56px)}
+.clauses li{counter-increment:c;padding:22px 0;border-top:1px solid var(--ink);display:grid;grid-template-columns:64px 1fr;gap:12px}
+.clauses li::before{content:"§" counter(c);font:600 15px var(--mono);color:var(--red);padding-top:4px}
+.clauses h3{font-weight:800;font-stretch:85%;font-size:clamp(1.25rem,2vw,1.55rem);line-height:1.1;margin-bottom:8px}
+.clauses p{margin:0;color:var(--ink-2)}
+
+/* Frontiers */
+.front{display:grid;grid-template-columns:1fr 1fr;border-top:2px solid var(--ink)}
+.front article{padding:clamp(24px,3vw,36px) clamp(0px,2vw,28px) 0 0}
+.front article+article{border-left:1px solid var(--ink);padding-left:clamp(20px,3vw,36px)}
+.tagline{font:600 13px var(--mono);color:var(--red);text-transform:uppercase}
+.front h3{font-weight:800;font-stretch:78%;font-size:clamp(1.8rem,3.4vw,2.8rem);line-height:1;margin:10px 0 14px;text-wrap:balance}
+.front p{color:var(--ink-2);margin:0}
+.diagram{margin:24px 0;border:1px solid var(--ink);background:#f7f6f2;padding:14px}
+.diagram svg{display:block;width:100%;height:auto}
+.diagram text{font-family:var(--mono);font-size:12px;fill:var(--ink)}
+.diagram .r{fill:var(--red)}
+.draw{stroke-dasharray:var(--len,400);stroke-dashoffset:var(--len,400);transition:stroke-dashoffset 1.6s var(--ease) .2s}
+.in .draw{stroke-dashoffset:0}
+.points{list-style:none;margin:0;padding:0}
+.points li{padding:10px 0;border-top:1px solid var(--rule);font-size:16px;color:var(--ink-2)}
+.points b{color:var(--ink)}
+.front .src{font:400 13px var(--mono);color:var(--ink-3);margin-top:14px}
+
+/* Service record */
+.record{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,56px)}
+table.svc{width:100%;border-collapse:collapse;font-size:16px}
+.svc th{font:500 12px var(--mono);text-transform:uppercase;color:var(--ink-3);text-align:left;border-bottom:2px solid var(--ink);padding:0 10px 8px 0}
+.svc td{border-bottom:1px solid var(--rule);padding:14px 10px 14px 0;vertical-align:top}
+.svc td:first-child{font:500 13px var(--mono);white-space:nowrap;color:var(--ink-3);width:150px}
+.svc td b{display:block;font-weight:800;font-stretch:85%;font-size:19px;line-height:1.15}
+.svc tr.next td{color:var(--red)}.svc tr.next td b{color:var(--red)}
+.svc span{color:var(--ink-2);font-size:15px}
+.creds h3{font:600 12px var(--mono);text-transform:uppercase;color:var(--ink-3);border-bottom:2px solid var(--ink);padding-bottom:8px;margin:0 0 4px}
+.creds ul{list-style:none;margin:0 0 26px;padding:0}
+.creds li{padding:9px 0;border-bottom:1px solid var(--rule);font-weight:500}
+.testi{display:grid;grid-template-columns:minmax(0,760px);gap:clamp(24px,4vw,56px);margin-top:clamp(40px,6vw,64px)}
+.testi figure{margin:0;border-left:4px solid var(--red);padding-left:20px}
+.testi blockquote{margin:0;font-weight:600;font-stretch:88%;font-size:clamp(1.2rem,2vw,1.5rem);line-height:1.25;text-wrap:pretty}
+.testi figcaption{font:400 13px var(--mono);color:var(--ink-3);margin-top:12px}
+
+/* Evidence */
+.evidence{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.evidence a{display:grid;grid-template-columns:150px 1fr 220px;gap:20px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--ink);text-decoration:none;position:relative;transition:padding .25s var(--ease),background-color .2s var(--ease)}
+.evidence a:hover{background:var(--ink);color:var(--paper);padding-left:14px;padding-right:14px}
+.evidence .ex{font:600 13px var(--mono);color:var(--red)}
+.evidence h3{font-weight:800;font-stretch:80%;font-size:clamp(1.3rem,2.3vw,1.85rem);line-height:1.05}
+.evidence p{margin:6px 0 0;color:var(--ink-2);font-size:15.5px;max-width:62ch}
+.evidence a:hover p,.evidence a:hover .why{color:#cfcdc6}
+.evidence .why{font:500 13px var(--mono);color:var(--ink-3)}
+.arrow{font:600 20px var(--mono);transition:transform .2s var(--ease)}
+.evidence a:hover .arrow{transform:translate(3px,-3px);color:var(--marker)}
+
+/* Log */
+.log{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.log a{display:grid;grid-template-columns:120px 1fr 120px;gap:20px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--rule);text-decoration:none}
+.log time,.log .k{font:500 13px var(--mono);color:var(--ink-3)}
+.log .k{text-align:right}
+.log .t{font-weight:600;font-size:18px;line-height:1.3;background:linear-gradient(var(--marker),var(--marker)) 0 88%/0 40% no-repeat;transition:background-size .35s var(--ease)}
+.log a:hover .t{background-size:100% 40%}
+.more{font:400 14px var(--mono);color:var(--ink-3);margin:20px 0 0}
+.more a{color:var(--ink)}
+
+/* Contact */
+.contact{background:var(--ink);color:var(--paper);padding:clamp(64px,9vw,120px) 0;position:relative;overflow:hidden}
+.contact .folio-no{border-color:var(--paper);color:#a8a69f}
+.contact h2{font-weight:900;font-stretch:65%;text-transform:uppercase;font-size:clamp(3rem,10vw,8.4rem);line-height:.86;margin-top:24px}
+.contact h2 em{font-style:normal;color:var(--marker)}
+.contact p{color:#c9c7bf;max-width:56ch;margin:24px 0 0}
+.contact .links{display:flex;flex-wrap:wrap;gap:0;margin-top:36px;border-top:1px solid #4a4944}
+.contact .links a{flex:1 1 240px;padding:18px 28px 18px 0;margin-right:16px;border-bottom:1px solid #4a4944;text-decoration:none;display:flex;justify-content:space-between;gap:10px;font-weight:700;font-size:18px}
+.contact .links a span{font:400 13px var(--mono);color:#a8a69f;align-self:center}
+.contact .links a:hover{color:var(--marker)}
+.contact .stamp{position:absolute;right:var(--gutter);top:clamp(40px,6vw,80px);color:var(--marker);border-color:var(--marker);mix-blend-mode:normal;font-size:17px}
+footer{background:var(--ink);color:#a8a69f;font:400 13px var(--mono);padding:0 0 32px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;border-top:1px solid #4a4944;padding-top:20px}
+
+/* Crawl easter egg */
+.crawl{position:fixed;inset:0;z-index:70;background:#000;color:#ffd23f;display:none;overflow:hidden;perspective:340px;cursor:pointer}
+.crawl.on{display:block}
+.crawl .intro{position:absolute;inset:0;display:grid;place-items:center;color:#4bd5ee;font-size:clamp(18px,2.4vw,28px);text-align:center;padding:20px;animation:fade 3.5s forwards}
+.crawl .text{position:absolute;left:50%;bottom:0;width:min(620px,86vw);transform-origin:50% 100%;transform:translateX(-50%) rotateX(24deg);animation:crawl 34s linear 3.2s forwards;top:100%}
+.crawl .text p{font-weight:700;font-size:clamp(20px,2.6vw,30px);text-align:justify;line-height:1.35}
+.crawl .text h3{text-align:center;font-weight:800;font-size:clamp(26px,3.4vw,40px);text-transform:uppercase;margin-bottom:24px}
+.crawl .close{position:absolute;right:16px;top:16px;z-index:2;font:500 13px var(--mono);color:#aaa;background:none;border:1px solid #444;padding:10px 14px;cursor:pointer;min-height:44px}
+@keyframes fade{0%,70%{opacity:1}100%{opacity:0}}
+@keyframes crawl{from{top:100%}to{top:-260%}}
+
+/* Reveal */
+.js .rv{opacity:0;transform:translateY(16px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .rv,.js .stamp{opacity:1;transform:rotate(-7deg)}.js .rv{transform:none}
+  .rd::after{transform:scaleX(0)}
+  .draw{stroke-dashoffset:0}
+  .hl{background-size:100% 100%}
+}
+@media (max-width:1000px){
+  .cover-grid{grid-template-columns:150px 1fr}
+  .cover-grid .fields-col{grid-column:1/-1}
+  .photo{width:150px}
+  .profile,.record,.testi{grid-template-columns:1fr}
+  .evidence a{grid-template-columns:130px 1fr}.evidence .why{grid-column:2;grid-row:2}
+}
+@media (max-width:760px){
+  .nav a:not(.cta){display:none}
+  .file span{display:none}
+  .folio-head,.split{grid-template-columns:1fr;gap:12px}
+  .clauses,.front{grid-template-columns:1fr}
+  .front article+article{border-left:0;border-top:1px solid var(--ink);padding-left:0;margin-top:28px}
+  .front article{padding-right:0}
+  .log a{grid-template-columns:1fr;gap:2px}.log .k{text-align:left}
+  .abil{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .name .last{-webkit-text-stroke-width:1.5px}
+}
+@media (max-width:520px){
+  body{font-size:16px}
+  .cover-grid{grid-template-columns:1fr}
+  .photo{width:120px}
+  .evidence a{grid-template-columns:1fr;gap:6px 12px}.evidence .ex{grid-column:1/-1}.evidence .why{grid-column:1;grid-row:auto}
+  .svc td:first-child{width:auto;white-space:normal}
+  .btn{flex:1 1 auto;justify-content:center}
+  .contact .stamp{position:static;margin-bottom:12px}
+}
+</style>
 </head>
 <body>
-  <canvas id="particles"></canvas>
-  <header>
-    <div class="container">
-      <h1>
-        <span class="rocket">🚀</span>
-        <span class="base-text">Base Estelar de Jose Cazorla</span>
-        <span class="alien">👾</span>
-      </h1>
-      <h3>Apasionado por las Nuevas Tecnologías y el Universo DevSecOps</h3>
-    </div>
-  </header>
+<a class="skip" href="#main">Saltar al contenido</a>
 
-  <section id="about">
-    <div class="container">
-      <h2>🌌 Sobre Mí</h2>
-      <div class="about-content">
-        <p>¡Saludos, viajero espacial! Soy <strong>Jose Cazorla</strong>, un ingeniero del caos y padawan del código, explorando los confines del desarrollo, la seguridad y las operaciones. Mi misión: construir sistemas robustos mientras navego por galaxias de datos y microservicios.</p>
-        <ul>
-          <li>🔭 <strong>Misión Actual</strong>: Trabajando en proyectos propios desde mi laboratorio secreto.</li>
-          <li>🌱 <strong>Entrenamiento Jedi</strong>: Estudiando <strong>IA & Blockchain</strong> para dominar la fuerza.</li>
-          <li>📡 <strong>Transmisiones</strong>: Conecta conmigo en <a href="https://www.linkedin.com/in/jose-cazorla-gijón/" target="_blank">LinkedIn</a> o revisa mis crónicas en <a href="https://app.gitbook.com/o/k7QYsShdQGtU4A4BIIYh/s/hRWvJhDe1Y2Q8p4jQGqV/" target="_blank">GitBook</a> (en construcción, como toda buena Estrella de la Muerte).</li>
-        </ul>
-      </div>
-    </div>
-  </section>
+<header class="bar">
+  <div class="wrap">
+    <div class="file"><b>JC</b><span>Jose Cazorla Gijón</span></div>
+    <nav class="nav" aria-label="Principal">
+      <a href="#perfil">Perfil</a>
+      <a href="#doctrina">Cómo trabajo</a>
+      <a href="#fronteras">IA y cuántica</a>
+      <a href="#historial">Trayectoria</a>
+      <a href="#contacto" class="cta">Contacto</a>
+    </nav>
+  </div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+</header>
 
-  <section id="tech">
-    <div class="container">
-      <h2>🖥️ Arsenal Tecnológico</h2>
-      <p>Mis herramientas son como el cinturón de Batman o el inventario de un RPG: siempre listas para la acción.</p>
-      <svg id="tech-svg" width="100%" height="300"></svg>
-    </div>
-  </section>
-
-  <section id="connect">
-    <div class="container">
-      <h2>📡 Conecta con la Red</h2>
-      <p>Únete a mi tripulación interestelar:</p>
-      <div class="connect-icons">
-        <a href="https://twitter.com/jcazorla90" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" width="40" height="40"/></a>
-        <a href="https://linkedin.com/in/jose-cazorla-gijón" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" width="40" height="40"/></a>
-        <a href="https://dev.to/jcazorla90" target="_blank"><img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/dev-dot-to.svg" alt="Dev.to" width="40" height="40"/></a>
-        <a href="https://codepen.io/jcazorla90" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="CodePen" width="40" height="40"/></a>
-        <a href="https://stackoverflow.com/users/tipodeincognito" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="Stack Overflow" width="40" height="40"/></a>
-      </div>
-    </div>
-  </section>
-
-  <section id="blog">
-    <div class="container">
-      <h2>📝 Mi Blog: La Mazmorra del Androide</h2>
-      <p>Explora mis escritos sobre tecnología, IA y más en <a href="https://lamazmorradeliandroide.blogspot.com/" target="_blank">La Mazmorra del Androide</a>.</p>
-      <div class="blog-posts" id="blog-posts">
-        <!-- Las entradas se cargarán dinámicamente -->
-      </div>
-    </div>
-  </section>
-
-  <section id="projects">
-    <div class="container">
-      <h2>🌟 Proyectos Destacados</h2>
-      <div class="projects-grid">
-        <div class="project-card">
-          <h3>Monitor de Microservicios</h3>
-          <p>Un panel en Grafana para visualizar la comunicación entre microservicios con D3.js. (En desarrollo)</p>
-          <a href="https://github.com/jcazorla90" target="_blank">Ver en GitHub</a>
+<main id="main">
+  <div class="cover">
+    <div class="wrap">
+      <div class="cover-top"><span>Ciberseguridad · Valencia, España</span><span>Perfil profesional</span></div>
+      <h1 class="name"><span>Jose Cazorla</span><span>Gijón</span></h1>
+      <div class="cover-grid">
+        <div>
+          <div class="photo"><img src="data:image/jpeg;base64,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" alt="Retrato de Jose Cazorla Gijón" width="170" height="227"></div>
+                  </div>
+        <div>
+          <p class="claim">Ayudo a convertir el <span class="rd" style="--d:.5s">riesgo de ciberseguridad</span> <span class="rd" style="--d:.9s">en decisiones de negocio.</span></p>
+          <p class="lede">Soy arquitecto senior de seguridad en Kyndryl. Trabajo en estrategia, gobierno y arquitectura de seguridad, sobre todo en cloud, y sigo de cerca dos temas que van a cambiar mucho el sector: la seguridad de la IA y la criptografía poscuántica.</p>
+          <div class="cta-row">
+            <a class="btn btn-red" href="https://www.linkedin.com/in/jose-cazorla/" target="_blank" rel="noopener">Escríbeme en LinkedIn</a>
+            <a class="btn" href="#perfil">Saber más</a>
+          </div>
         </div>
-        <div class="project-card">
-          <h3>Automatización DevSecOps</h3>
-          <p>Scripts y pipelines para CI/CD con seguridad integrada usando Jenkins y Docker.</p>
-          <a href="https://github.com/jcazorla90" target="_blank">Ver en GitHub</a>
+        <div class="fields-col">
+          <dl class="fields">
+            <div><dt>Cargo</dt><dd>Arquitecto senior de seguridad</dd></div>
+            <div><dt>Empresa</dt><dd>Kyndryl</dd></div>
+            <div><dt>Ubicación</dt><dd>Valencia, España</dd></div>
+            <div><dt>Formación</dt><dd>MBA · Máster en cibercrimen</dd></div>
+            <div><dt>Marcos</dt><dd>ISO 27001 · ENS · NIS2 · DORA · Ley de IA</dd></div>
+            <div class="goal"><dt>Abierto a</dt><dd>Liderazgo en seguridad</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="folio" id="perfil" aria-labelledby="h-perfil">
+    <div class="wrap">
+      <div class="folio-head rv">
+        <p class="folio-no"><b>Folio 1</b>Perfil</p>
+        <h2 id="h-perfil">Sobre mí</h2>
+      </div>
+      <div class="split">
+        <p class="note rv">Antes: <b>Principal Cloud &amp; DevSecOps Architect</b>. Perito judicial en informática forense.</p>
+        <div class="profile">
+          <div class="rv">
+            <p class="big">Creo que la seguridad funciona mejor cuando se explica en términos de negocio y se integra en cómo trabajan los equipos, <span class="hl">no cuando llega al final como un freno</span>.</p>
+            <p class="body">Vengo del lado técnico: cloud, Kubernetes, DevSecOps e informática forense. Eso me ayuda a proponer soluciones que se pueden construir de verdad. Hoy diseño arquitecturas de seguridad para clientes empresariales y cada vez me dedico más a la parte de estrategia, riesgo y gobierno.</p>
+            <p class="body">Fuera del trabajo escribo en LinkedIn, doy charlas como voluntario en la Fundación Cibervoluntarios y sigo trasteando con proyectos en GitHub.</p>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="stats">
-    <div class="container">
-      <h2>🎮 Stats de Jugador</h2>
-      <div class="stats-grid">
-        <div class="stats-wrapper">
-          <img src="https://github-readme-stats.vercel.app/api?username=jcazorla90&show_icons=true&theme=radical&locale=en" alt="GitHub Stats" />
-          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jcazorla90&layout=compact&theme=radical" alt="Top Languages" />
-          <img id="mage-sprite" src="BlackMage-ff1-psp.webp" alt="Mage Sprite" />
-        </div>
+  <section class="folio" id="doctrina" aria-labelledby="h-doc">
+    <div class="wrap">
+      <div class="folio-head rv">
+        <p class="folio-no"><b>Folio 2</b>Enfoque</p>
+        <h2 id="h-doc">Cómo trabajo</h2>
+      </div>
+      <ol class="clauses">
+        <li class="rv"><div><h3>Hablar de riesgo en términos de negocio</h3><p>Cuantificar el riesgo ayuda a priorizar dónde invertir y a que dirección decida con datos.</p></div></li>
+        <li class="rv" style="--d:.06s"><div><h3>Cumplimiento que se pueda demostrar</h3><p>ISO 27001, ENS, RGPD, NIS2 y DORA traducidos a controles y evidencias que se generan en el día a día, no solo antes de la auditoría.</p></div></li>
+        <li class="rv"><div><h3>Seguridad desde el diseño</h3><p>Cloud, Zero Trust y DevSecOps para que la seguridad forme parte de la arquitectura desde el principio.</p></div></li>
+        <li class="rv" style="--d:.06s"><div><h3>IA con controles</h3><p>Adoptar IA generativa y agentes con gobierno, controles y un plan de respuesta desde el principio, alineados con la ley europea de IA.</p></div></li>
+        <li class="rv"><div><h3>Prepararse para la poscuántica</h3><p>Empezar ya el inventario y la migración criptográfica, porque los plazos son largos.</p></div></li>
+        <li class="rv" style="--d:.06s"><div><h3>Explicarlo bien</h3><p>La seguridad la hacen personas. Intento explicar lo técnico de forma que todo el equipo lo entienda.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="folio" id="fronteras" aria-labelledby="h-front">
+    <div class="wrap">
+      <div class="folio-head rv">
+        <p class="folio-no"><b>Folio 3</b>Temas que sigo de cerca</p>
+        <h2 id="h-front">IA y computación cuántica</h2>
+      </div>
+      <div class="front">
+        <article class="rv">
+          <p class="tagline">Seguridad de la IA</p>
+          <h3>Usar la IA sin abrir una puerta nueva</h3>
+          <p>Los LLMs y los agentes autónomos traen riesgos nuevos. Estas son las piezas en las que me estoy centrando:</p>
+          <div class="diagram" aria-label="Esquema: la petición del usuario pasa por un AI gateway que bloquea la inyección de prompts antes de llegar al modelo y a los datos">
+            <svg viewBox="0 0 420 130" role="img" aria-hidden="true">
+              <rect x="6" y="44" width="90" height="40" fill="none" stroke="#141414" stroke-width="1.5"/><text x="51" y="68" text-anchor="middle">Usuario</text>
+              <rect x="164" y="34" width="96" height="60" fill="#141414"/><text x="212" y="60" text-anchor="middle" fill="#f2f1ed" style="fill:#f2f1ed">AI</text><text x="212" y="76" text-anchor="middle" style="fill:#f2f1ed">gateway</text>
+              <rect x="324" y="44" width="90" height="40" fill="none" stroke="#141414" stroke-width="1.5"/><text x="369" y="68" text-anchor="middle">Modelo</text>
+              <path class="draw" style="--len:70" d="M96 64h66" stroke="#141414" stroke-width="2" fill="none"/>
+              <path class="draw" style="--len:64" d="M260 64h62" stroke="#141414" stroke-width="2" fill="none"/>
+              <path class="draw" style="--len:120" d="M120 18 C150 18 170 18 186 34" stroke="#cf2a1f" stroke-width="2" fill="none" stroke-dasharray="4 4"/>
+              <text x="8" y="16" class="r">prompt injection</text>
+              <text x="190" y="118" text-anchor="middle" class="r">✕ bloqueado · registrado · auditado</text>
+            </svg>
+          </div>
+          <ul class="points">
+            <li><b>AI gateways</b> que filtran inyección de prompts, fuga de datos y abuso del modelo.</li>
+            <li><b>DevSecLLMOps:</b> seguridad en todo el ciclo de vida de modelos, datos y pipelines.</li>
+            <li><b>Cumplimiento de la ley europea de IA:</b> clasificación de riesgos, trazabilidad y supervisión humana.</li>
+            <li><b>Gobierno de agentes y automatizaciones</b> low-code antes de que se conviertan en shadow IT.</li>
+          </ul>
+          <p class="src">Mi repositorio sobre el tema: <a href="https://github.com/JCazorla90/llm-enterprise-security-architecture" target="_blank" rel="noopener">arquitectura de seguridad para LLMs</a> · serie «Del Prompt al Compliance»</p>
+        </article>
+        <article class="rv" style="--d:.08s">
+          <p class="tagline">Criptografía poscuántica</p>
+          <h3>Lo que se cifra hoy podría leerse mañana</h3>
+          <p>Hay datos cifrados que se pueden robar hoy y descifrar cuando exista un ordenador cuántico capaz. Por eso conviene planificar la migración con tiempo:</p>
+          <div class="diagram" aria-label="Línea temporal: hoy se roban datos cifrados, el día Q se descifran; migrar a algoritmos poscuánticos antes rompe la cadena">
+            <svg viewBox="0 0 420 130" role="img" aria-hidden="true">
+              <path class="draw" style="--len:400" d="M10 70H410" stroke="#141414" stroke-width="2" fill="none"/>
+              <circle cx="40" cy="70" r="7" fill="#141414"/><text x="40" y="100" text-anchor="middle">Hoy</text><text x="40" y="116" text-anchor="middle">se roba</text>
+              <circle cx="180" cy="70" r="7" fill="#f2f1ed" stroke="#141414" stroke-width="2"/><text x="180" y="100" text-anchor="middle">Migración</text><text x="180" y="116" text-anchor="middle">ML-KEM / ML-DSA</text>
+              <circle cx="370" cy="70" r="9" fill="#cf2a1f"/><text x="370" y="100" text-anchor="middle" class="r">Día Q</text><text x="370" y="116" text-anchor="middle" class="r">se descifra</text>
+              <path class="draw" style="--len:360" d="M40 54 C120 10 290 10 366 56" stroke="#cf2a1f" stroke-width="2" fill="none" stroke-dasharray="4 4"/>
+              <text x="210" y="22" text-anchor="middle" class="r">«guarda ahora, descifra después»</text>
+            </svg>
+          </div>
+          <ul class="points">
+            <li><b>Inventario criptográfico:</b> qué algoritmos usa cada sistema y qué datos protegen.</li>
+            <li><b>Agilidad criptográfica:</b> cambiar de algoritmo sin reescribir las aplicaciones.</li>
+            <li><b>Migración por prioridad</b> según la vida útil y la sensibilidad del dato, con TLS 1.3 híbrido como transición.</li>
+          </ul>
+          <p class="src">Banco de pruebas: <a href="https://github.com/JCazorla90/pqc-tls-lab" target="_blank" rel="noopener">laboratorio de TLS poscuántico</a></p>
+        </article>
       </div>
     </div>
   </section>
 
-  <footer>
-    <div class="container">
-      <p>"Que el código te acompañe, y que tus pipelines siempre sean verdes."</p>
-      <img src="https://media.giphy.com/media/r3knno4y8phhC/giphy.gif?cid=ecf05e47p4k7zzkvmsfnx8gt5316ruc2ie7bxl6wjlck7wol&ep=v1_gifs_search&rid=giphy.gif&ct=g" alt="Baby Yoda GIF" class="yoda-gif" />
+  <section class="folio" id="historial" aria-labelledby="h-hist">
+    <div class="wrap">
+      <div class="folio-head rv">
+        <p class="folio-no"><b>Folio 4</b>Trayectoria</p>
+        <h2 id="h-hist">Experiencia y formación</h2>
+      </div>
+      <div class="record">
+        <table class="svc rv">
+          <thead><tr><th scope="col">Periodo</th><th scope="col">Destino</th></tr></thead>
+          <tbody>
+            <tr><td>Actual · Kyndryl</td><td><b>Arquitecto senior de seguridad</b><span>Arquitecturas y estrategias de seguridad para entornos empresariales, cloud e híbridos.</span></td></tr>
+            <tr><td>Etapa anterior</td><td><b>Principal Cloud &amp; DevSecOps Architect</b><span>Arquitectura cloud, Kubernetes y DevSecOps, con liderazgo técnico de proyectos.</span></td></tr>
+            <tr><td>Desde 2022</td><td><b>Ponente · Fundación Cibervoluntarios</b><span>Charlas y talleres de tecnología y ciberseguridad.</span></td></tr>
+            <tr><td>Desde 2021</td><td><b>Voluntario · Internet Society</b><span>Comunidad por una internet abierta y segura.</span></td></tr>
+          </tbody>
+        </table>
+        <div class="creds rv" style="--d:.08s">
+          <h3>Formación</h3>
+          <ul><li>MBA</li><li>Máster en Análisis de Cibercrimen y Ciberdelito</li><li>Universidad Isabel I</li></ul>
+          <h3>Acreditaciones</h3>
+          <ul><li>Perito judicial en informática forense</li><li>CCISSP, Information Systems Security Professional</li><li>Cybersecurity and Its Ten Domains</li></ul>
+        </div>
+      </div>
+      <div class="testi">
+        <figure class="rv"><blockquote>«Es capaz de simplificar conceptos técnicos complejos de una manera amigable y comprensible para todos los miembros del equipo.»</blockquote><figcaption>Sergio Manzanero, en una recomendación de LinkedIn</figcaption></figure>
+      </div>
     </div>
-  </footer>
+  </section>
 
-  <script src="scripts.js"></script>
+  <section class="folio" id="pruebas" aria-labelledby="h-pr">
+    <div class="wrap">
+      <div class="folio-head rv">
+        <p class="folio-no"><b>Folio 5</b>Proyectos</p>
+        <h2 id="h-pr">Proyectos personales</h2>
+      </div>
+      <ul class="evidence">
+        <li class="rv"><a href="https://github.com/JCazorla90/zero-pii-sdm-pipeline" target="_blank" rel="noopener"><span class="ex">Python · Terraform</span><div><h3>Zero-PII: datos de producción anonimizados para laboratorio</h3><p>Anonimiza datos de producción, verifica la firma de cada artefacto y archiva evidencias de auditoría inalterables.</p></div><span class="why">Cumplimiento ISO 27001 y ENS</span></a></li>
+        <li class="rv"><a href="https://github.com/JCazorla90/SMTP-TLS-Security-Auditor" target="_blank" rel="noopener"><span class="ex">Python</span><div><h3>Auditor de seguridad de correo y web</h3><p>Evalúa cifrado, protección anti-suplantación y listas negras, y genera un informe en PDF y HTML.</p></div><span class="why">Exposición y reputación</span></a></li>
+        <li class="rv"><a href="https://github.com/JCazorla90/hybrid-sre-platform" target="_blank" rel="noopener"><span class="ex">Python · Django</span><div><h3>Plataforma SRE y SecOps híbrida</h3><p>Observabilidad, SIEM ligero y almacenamiento distribuido para detectar antes y recuperar más rápido.</p></div><span class="why">Resiliencia operativa</span></a></li>
+        <li class="rv"><a href="https://github.com/JCazorla90/CloudViewCMDB" target="_blank" rel="noopener"><span class="ex">JavaScript</span><div><h3>CloudView CMDB</h3><p>Inventario visual de activos en AWS, Azure, GCP e IBM Cloud. En desarrollo.</p></div><span class="why">Visibilidad de activos</span></a></li>
+      </ul>
+      <p class="more">Más en <a href="https://github.com/JCazorla90" target="_blank" rel="noopener">GitHub</a>.</p>
+    </div>
+  </section>
+
+  <section class="folio" id="bitacora" aria-labelledby="h-log">
+    <div class="wrap">
+      <div class="folio-head rv">
+        <p class="folio-no"><b>Folio 6</b>Artículos</p>
+        <h2 id="h-log">Lo que escribo en LinkedIn</h2>
+      </div>
+      <ul class="log">
+        <li class="rv"><a href="https://es.linkedin.com/pulse/de-vulnerabilidades-valor-cuantificar-el-riesgo-es-jose-cazorla-gij%C3%B3n-at8pf" target="_blank" rel="noopener"><time datetime="2026-02-26">26.02.2026</time><span class="t">De vulnerabilidades a valor: cuantificar el riesgo es hablar el idioma del CEO</span><span class="k">Estrategia</span></a></li>
+        <li class="rv"><a href="https://es.linkedin.com/pulse/jurassic-park-security-c%C3%B3mo-proteger-sistemas-legacy-30-jose-eivif" target="_blank" rel="noopener"><time datetime="2026-02-19">19.02.2026</time><span class="t">Jurassic Park Security: proteger sistemas legacy sin reescribir 30 años de código</span><span class="k">Riesgo</span></a></li>
+        <li class="rv"><a href="https://es.linkedin.com/pulse/kubernetes-hardenizado-checklist-t%C3%A9cnico-para-blindar-cazorla-gij%C3%B3n-mc0zf" target="_blank" rel="noopener"><time datetime="2026-02-04">04.02.2026</time><span class="t">Kubernetes hardenizado: checklist técnico para blindar tu clúster</span><span class="k">Técnico</span></a></li>
+        <li class="rv"><a href="https://es.linkedin.com/pulse/el-gusano-en-la-manzana-blindando-software-supply-era-cazorla-gij%C3%B3n-i63jf" target="_blank" rel="noopener"><time datetime="2026-01-27">27.01.2026</time><span class="t">El gusano en la manzana: blindando el software supply chain</span><span class="k">Supply chain</span></a></li>
+        <li class="rv"><a href="https://es.linkedin.com/pulse/tu-cloud-est%C3%A1-abierto-la-ilusi%C3%B3n-de-seguridad-del-y-el-cazorla-gij%C3%B3n-m2ijf" target="_blank" rel="noopener"><time datetime="2026-01-20">20.01.2026</time><span class="t">¿Tu cloud está «abierto»? La ilusión de la seguridad del proveedor</span><span class="k">Cloud</span></a></li>
+        <li class="rv"><a href="https://es.linkedin.com/pulse/el-caos-de-los-bots-c%C3%B3mo-gobernar-la-automatizaci%C3%B3n-cazorla-gij%C3%B3n-owrtf" target="_blank" rel="noopener"><time datetime="2026-01-14">14.01.2026</time><span class="t">El caos de los bots: gobernar la automatización low-code sin matar la productividad</span><span class="k">Gobierno</span></a></li>
+      </ul>
+      <p class="more">Todos en <a href="https://www.linkedin.com/in/jose-cazorla/recent-activity/articles/" target="_blank" rel="noopener">LinkedIn</a> · lo personal, en <a href="https://lamazmorradeliandroide.blogspot.com/" target="_blank" rel="noopener">La Mazmorra del Androide</a>.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contacto" aria-labelledby="h-contacto">
+    <div class="wrap">
+      <p class="folio-no rv"><b>Folio 7</b>Contacto</p>
+      <h2 id="h-contacto" class="rv">¿Hablamos<em>?</em></h2>
+      <p class="rv">Si quieres comentar un proyecto, una oportunidad o simplemente hablar de seguridad, escríbeme por LinkedIn.</p>
+      <div class="links rv">
+        <a href="https://www.linkedin.com/in/jose-cazorla/" target="_blank" rel="noopener">LinkedIn <span>in/jose-cazorla</span></a>
+        <a href="https://github.com/JCazorla90" target="_blank" rel="noopener">GitHub <span>JCazorla90</span></a>
+        <a href="https://x.com/JCazorla90" target="_blank" rel="noopener">X <span>@JCazorla90</span></a>
+        <a href="https://lamazmorradeliandroide.blogspot.com/" target="_blank" rel="noopener">Blog <span>La Mazmorra</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y">2026</span> Jose Cazorla Gijón</span>
+    <span>Que la fuerza te acompañe · ↑↑↓↓←→←→BA</span>
+  </div>
+</footer>
+
+<div class="crawl" id="crawl" role="dialog" aria-modal="true" aria-label="Easter egg: texto de apertura galáctico">
+  <button class="close" type="button" id="crawl-close">Cerrar · Esc</button>
+  <div class="intro">Hace mucho tiempo, en un centro de datos muy, muy lejano…</div>
+  <div class="text">
+    <h3>Episodio IV<br>Un viernes por la tarde</h3>
+    <p>Es una época de guerra digital. Desde servidores ocultos, el ransomware ha logrado su primera victoria contra la galaxia de los parches pendientes.</p>
+    <p>Mientras tanto, un humilde arquitecto de seguridad intenta explicar al Consejo Galáctico por qué no conviene desplegar en producción un viernes a las seis de la tarde.</p>
+    <p>Nadie le hace caso. Pero tiene un backup…</p>
+  </div>
+</div>
+
+<script>
+{
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.getElementById('y').textContent = new Date().getFullYear();
+
+  /* Reading progress */
+  const prog = document.getElementById('progress');
+  const onScroll = () => {
+    const h = document.documentElement.scrollHeight - innerHeight;
+    prog.style.setProperty('--p', h > 0 ? Math.min(1, scrollY / h) : 0);
+  };
+  addEventListener('scroll', onScroll, {passive: true}); onScroll();
+
+  /* Cover: declassify then stamp */
+  if (reduce) {
+    document.querySelectorAll('.rd').forEach(r => r.classList.add('open'));
+  } else {
+    document.documentElement.classList.add('js');
+    setTimeout(() => document.querySelectorAll('.cover .rd').forEach(r => r.classList.add('open')), 300);
+  }
+
+  /* Reveal below the fold */
+  if (!reduce && 'IntersectionObserver' in window) {
+    const all = [...document.querySelectorAll('.rv')];
+    const later = all.filter(el => el.getBoundingClientRect().top > innerHeight);
+    all.forEach(el => { if (!later.includes(el)) { el.classList.add('in'); if (el.classList.contains('stamp')) el.classList.add('down'); } });
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('in');
+      if (e.target.classList.contains('stamp')) setTimeout(() => e.target.classList.add('down'), 500);
+      io.unobserve(e.target);
+    }), {rootMargin: '0px 0px -10% 0px'});
+    later.forEach(el => io.observe(el));
+  } else {
+    document.querySelectorAll('.rv').forEach(el => el.classList.add('in'));
+  }
+
+  /* Konami → opening crawl */
+  const crawl = document.getElementById('crawl'), closeBtn = document.getElementById('crawl-close');
+  let last = null;
+  const open = () => { if (reduce) return; last = document.activeElement; crawl.classList.add('on'); closeBtn.focus(); };
+  const close = () => { crawl.classList.remove('on'); if (last) last.focus(); };
+  crawl.addEventListener('click', close);
+  const code = ['ArrowUp','ArrowUp','ArrowDown','ArrowDown','ArrowLeft','ArrowRight','ArrowLeft','ArrowRight','b','a']; let pos = 0;
+  addEventListener('keydown', e => {
+    if (e.key === 'Escape' && crawl.classList.contains('on')) { close(); return; }
+    const k = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+    pos = k === code[pos] ? pos + 1 : (k === code[0] ? 1 : 0);
+    if (pos === code.length) { pos = 0; open(); }
+  });
+}
+</script>
 </body>
 </html>
